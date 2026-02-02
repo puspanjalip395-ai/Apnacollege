@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PushPA Secondary School - Excellence in Education</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://thumbs.dreamstime.com/b/modern-school-building-beautiful-exterior-large-lawn-clear-sky-sunny-day-359264304.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 140px 20px;
+    }
+    header h1 {
+      font-size: 4rem;
+      margin-bottom: 12px;
+    }
+    header p {
+      font-size: 1.5rem;
+      margin-bottom: 35px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #e74c3c;
+      color: white;
+      padding: 14px 36px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin: 0 10px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background-color: #c0392b;
+    }
+    section {
+      padding: 70px 20px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      color: #2c3e50;
+      font-size: 2.8rem;
+    }
+    .team, .staff-contacts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 35px;
+      text-align: center;
+    }
+    .team-member, .contact-card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .team-member:hover, .contact-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    }
+    .team-member h3, .contact-card h3 {
+      margin: 18px 0 10px;
+      color: #2980b9;
+      font-size: 1.5rem;
+    }
+    .team-member p, .contact-card p.role {
+      color: #555;
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+    .contact-card .phone {
+      font-size: 2.4rem;
+      font-weight: bold;
+      color: #e74c3c;
+      margin: 15px 0;
+      display: block;
+    }
+    .contact-card .phone a {
+      color: #e74c3c;
+      text-decoration: none;
+    }
+    .contact-card .phone a:hover {
+      text-decoration: underline;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.04);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 3rem; }
+      header { padding: 100px 15px; }
+      h2 { font-size: 2.3rem; }
+      .btn { padding: 12px 28px; font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PushPA Secondary School</h1>
+    <p>Empowering Young Minds for a Bright Future</p>
+    <a href="#team" class="btn">Our Leadership</a>
+    <a href="#staff-contact" class="btn">Contact Staff</a>
+  </header>
+
+  <section id="welcome">
+    <h2>Welcome to PushPA Secondary School</h2>
+    <p style="text-align: center; max-width: 900px; margin: 0 auto 50px; font-size: 1.3rem; color: #444;">
+      We are dedicated to delivering quality education, strong discipline, and complete personality development.
+      Together, let's shape the leaders of tomorrow!
+    </p>
+    <div style="text-align: center;">
+      <img src="https://c8.alamy.com/comp/K6P18C/smiling-indian-high-school-students-studying-education-in-classroom-K6P18C.jpg"
+           alt="Happy students learning in classroom"
+           style="max-width: 100%; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>School Life at PushPA</h2>
+    <div class="gallery">
+      <img src="https://thumbs.dreamstime.com/b/blue-door-entrance-modern-red-brick-elementary-school-notable-feature-its-exterior-sunny-day-blue-door-409425259.jpg" alt="School building entrance">
+      <img src="https://thumbs.dreamstime.com/b/modern-school-building-6117641.jpg" alt="Modern school campus">
+      <img src="https://as2.ftcdn.net/jpg/05/26/92/87/1000_F_526928788_BF61ZM4RmuEleNlPulN6Xb8yX1JAE05e.jpg" alt="Students in classroom">
+      <img src="https://www.shutterstock.com/shutterstock/photos/2691937189/display_1500/stock-photo-indian-school-kids-laughing-out-loud-in-a-classroom-while-wearing-school-uniforms-enjoying-a-2691937189.jpg" alt="Happy children laughing">
+      <img src="https://media.gettyimages.com/id/480629461/photo/elementary-children-play-at-school-recess-or-park-on-playground.jpg?s=1024x1024&w=gi&k=20&c=zlLs7vki4WT-nXF9I-BJFUAVSmpb9bSfYSo325ip5Tg=" alt="Playground fun">
+      <img src="https://c8.alamy.com/comp/C27W02/primary-school-children-playing-in-the-playground-of-their-school-C27W02.jpg" alt="Children playing outside">
+    </div>
+  </section>
+
+  <section id="team" style="background: #ecf0f1;">
+    <h2>Our Management Team</h2>
+    <div class="team">
+      <div class="team-member">
+        <h3>Pushpa</h3>
+        <p>Owner</p>
+      </div>
+      <div class="team-member">
+        <h3>Shahil</h3>
+        <p>Manager</p>
+      </div>
+      <div class="team-member">
+        <h3>Chunnu</h3>
+        <p>Assistant Manager</p>
+      </div>
+      <div class="team-member">
+        <h3>Nisha</h3>
+        <p>Head Master</p>
+      </div>
+      <div class="team-member">
+        <h3>Aryan</h3>
+        <p>Assistant Master</p>
+      </div>
+      <div class="team-member">
+        <h3>Aashish</h3>
+        <p>Promoter</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="staff-contact" style="background: #fff;">
+    <h2>Staff Contact Numbers</h2>
+    <div class="staff-contacts">
+      <div class="contact-card">
+        <h3>Pushpa</h3>
+        <p class="role">owner</p>
+        <div class="phone"><a href="tel:+919876543210">+91 98765 43210</a></div>
+      </div>
+      <div class="contact-card">
+        <h3>Shahil</h3>
+        <p class="role">Manager</p>
+        <div class="phone"><a href="tel:+919876543211">+91 98765 43211</a></div>
+      </div>
+      <div class="contact-card">
+        <h3>Chunnu</h3>
+        <p class="role">Assistant Manager</p>
+        <div class="phone"><a href="tel:+919876543212">+91 98765 43212</a></div>
+      </div>
+      <div class="contact-card">
+        <h3>Nisha</h3>
+        <p class="role">Head Master</p>
+        <div class="phone"><a href="tel:+919876543213">+91 98765 43213</a></div>
+      </div>
+      <div class="contact-card">
+        <h3>Aryan</h3>
+        <p class="role">Assistant Master</p>
+        <div class="phone"><a href="tel:+919876543214">+91 98765 43214</a></div>
+      </div>
+      <div class="contact-card">
+        <h3>Aashish</h3>
+        <p class="role">Promoter</p>
+        <div class="phone"><a href="tel:+919876543215">+91 98765 43215</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 PushPA Secondary School. All rights reserved.</p>
+    <p>For admissions & inquiries, feel free to contact any of our staff members.</p>
+  </footer>
+
+</body>
+</html>
